@@ -1,0 +1,45 @@
+# ── Auto-generated data — never commit ─────────────────────────────────
+cache/
+results/
+*.pkl
+*.csv
+*.md.bak
+
+# Generated scan reports (in case they end up at repo root)
+signals_today_*.md
+sp500_*.csv
+
+# ── Python ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.Python
+build/
+dist/
+*.egg-info/
+
+# ── Jupyter ────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── macOS ──────────────────────────────────────────────────────────────
+.DS_Store
+._*
+
+# ── IDE / editor ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursorignore
+
+# ── Secrets ────────────────────────────────────────────────────────────
+.env
+.env.*
+secrets.yaml
+credentials.json
+*.key
